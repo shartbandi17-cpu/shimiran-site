@@ -1,0 +1,9 @@
+# Dependencies
+/node_modules
+
+# Build directory
+/.next/
+
+# Misc
+.DS_Store
+next-env.d.ts
